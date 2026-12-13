@@ -1,0 +1,15 @@
+[project]
+name = "solid2"
+version = "0.1.0"
+requires-python = ">=3.15"
+dependencies = [
+    "aiofiles",
+    "aiosqlite",
+    "argon2-cffi",
+    "fastapi",
+    "fastmcp",
+    "openai",
+    "pyjwt",
+    "tomli-w",
+    "uvicorn",
+]

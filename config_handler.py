@@ -5,8 +5,6 @@ import json
 from logging_handler import logger
 import tomli_w
 
-import asyncio
-
 class ConfigHandler:
     def __init__(self):
         self.config = self.load_config()
@@ -39,7 +37,7 @@ class ConfigHandler:
         except FileNotFoundError as e:
             logger.error("config.toml not found creating base config file")
             self.create_base_config()
-            self.load_config()
+            return self.load_config()
 
 
 
@@ -68,4 +66,4 @@ class McpListHandler():
 Mcp_handler = McpListHandler()
 
 if __name__ == "__main__":
-    asyncio.run(Mcp_handler.get_mcp_list())
+    print(Mcp_handler.get_mcp_list())
