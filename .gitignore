@@ -1,6 +1,8 @@
 .venv/
 .json
-*.toml
+config.toml
 __pycache__/
 *.log
 *.db
+sessions/
+.pytest_cache/
